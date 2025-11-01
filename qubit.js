@@ -3,10 +3,11 @@
 
 import { Client, GatewayIntentBits, ActionRowBuilder, ButtonBuilder, ButtonStyle,Partials  } from 'discord.js';
 import dotenv from 'dotenv';
+
 dotenv.config();
 const schoolDomain = process.env.schoolDomain 
 const botToken = process.env.botToken
-const apiKey = process.env.apiKey
+const canvasAUTH = process.env.canvasAUTH
 const client = new Client({
   intents: [
     GatewayIntentBits.Guilds,
@@ -66,7 +67,7 @@ client.on('messageCreate', async (message) => {
         }
     
     } 
-    if ((message.author.username == "osseven") && (message.content === "!fetchCourses")){
+    if ((message.author.username == "osseven") && (message.content === "!_FetchCourses")){
         
     }
 

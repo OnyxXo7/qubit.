@@ -11,6 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@notionhq/client": "^5.1.0",
     "canvas-lms-api": "^1.0.2",
     "discord.js": "^14.22.1",
     "dotenv": "^17.2.1",
